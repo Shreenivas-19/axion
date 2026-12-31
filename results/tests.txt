@@ -1,0 +1,46 @@
+
+> axion@1.0.0 test
+> node --test tests/*.test.js
+
+✔ 52 unique tyre identifiers and rejection of corrupted data (1.30864ms)
+✔ Rigid • data and attachment roles (61.804929ms)
+✔ Rigid • equilibrium and loaded sag (50.052838ms)
+✔ Rigid • steering centres, opposite turn, different radii (22.354109ms)
+✔ Rigid • swept tyre envelopes at combined stroke and steer limits (0.820171ms)
+✔ Rigid • powered acceleration, road rolling, brake, reverse, reset (56.036777ms)
+✔ Rigid • split traction and locking (25.692643ms)
+✔ Rigid • flat ice, TCS and friction circles (31.94655ms)
+✔ Rigid • anti-lock modulation on wet pavement (30.079574ms)
+✔ Rigid • different path speeds during a bend (11.950195ms)
+✔ Rigid • lift 3 (46.145363ms)
+✔ Rigid • lift 6 (30.045963ms)
+✔ Rigid • lift 3 and 6 (27.112592ms)
+✔ Tipper • data and attachment roles (0.791798ms)
+✔ Tipper • equilibrium and loaded sag (13.669463ms)
+✔ Tipper • steering centres, opposite turn, different radii (7.508997ms)
+✔ Tipper • swept tyre envelopes at combined stroke and steer limits (0.264731ms)
+✔ Tipper • powered acceleration, road rolling, brake, reverse, reset (18.620797ms)
+✔ Tipper • split traction and locking (10.458151ms)
+✔ Tipper • flat ice, TCS and friction circles (17.67083ms)
+✔ Tipper • anti-lock modulation on wet pavement (21.244429ms)
+✔ Tipper • different path speeds during a bend (8.259142ms)
+✔ Tipper • lift 3 (24.062264ms)
+✔ Semi • data and attachment roles (2.11394ms)
+✔ Semi • equilibrium and loaded sag (30.674374ms)
+✔ Semi • steering centres, opposite turn, different radii (14.806193ms)
+✔ Semi • swept tyre envelopes at combined stroke and steer limits (0.238842ms)
+✔ Semi • powered acceleration, road rolling, brake, reverse, reset (36.145296ms)
+✔ Semi • split traction and locking (19.412165ms)
+✔ Semi • flat ice, TCS and friction circles (30.229521ms)
+✔ Semi • anti-lock modulation on wet pavement (38.966887ms)
+✔ Semi • different path speeds during a bend (14.723769ms)
+✔ fifth-wheel position and articulation under reverse steering (46.217283ms)
+✔ fixed timestep and obstacle definitions (0.221125ms)
+ℹ tests 34
+ℹ suites 0
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 884.279554

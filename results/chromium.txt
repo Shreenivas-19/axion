@@ -1,0 +1,12 @@
+
+> axion@1.0.0 test:browser
+> node tests/browser.mjs
+
+Browser 141.0.7390.0
+Ready under /axion/ with only the HTML served
+Keyboard, pause and fixed step OK
+Per-truck render and UI checks, switch cycles [ [ 16, 40 ], [ 14, 36 ], [ 22, 50 ] ]
+10 experiment presets configured
+Offline file loaded
+Touch, drawer, settings and rotation OK
+WebGL fallback and runtime error checks OK

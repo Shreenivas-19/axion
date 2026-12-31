@@ -1,0 +1,8 @@
+
+> axion@1.0.0 scenarios
+> node tests/scenarios.mjs
+
+Rigid complete
+Tipper complete
+Semi complete
+93 records, 195989 fixed steps, 1633.2 s simulated

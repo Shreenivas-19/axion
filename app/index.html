@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#12151b" />
+    <title>AXION — Heavy Vehicle Dynamics Laboratory</title>
+    <link rel="icon" href="./mark.svg" />
+    <style>
+      html,
+      body {
+        margin: 0;
+        background: #15181d;
+        color: white;
+      }
+      #loading {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-content: center;
+        z-index: 100;
+        background: #14171c;
+        color: #ffc328;
+        font: italic 900 32px Arial;
+        text-align: center;
+        letter-spacing: 4px;
+      }
+      #loading p {
+        color: #e3e9eb;
+        font: 14px/1.6 Arial;
+        max-width: 520px;
+        letter-spacing: 0;
+        padding: 12px;
+      }
+    </style>
+    <script>
+      function fail(msg) {
+        let view = document.querySelector("#loading");
+        if (view) {
+          view.style.display = "grid";
+          view.querySelector("p").textContent =
+            msg +
+            " · Use a WebGL 2 browser with hardware acceleration. Check the project files and reload.";
+        }
+      }
+      window.addEventListener(
+        "error",
+        (e) => fail(e.message || "A local script or style failed to load"),
+        true,
+      );
+      window.addEventListener("unhandledrejection", (e) =>
+        fail(e.reason.message),
+      );
+      setTimeout(() => {
+        if (!document.body.dataset.ready) fail("Startup timed out");
+      }, 25000);
+    </script>
+  </head>
+  <body>
+    <div id="loading">
+      AXION
+      <p>Loading local components · 10%</p>
+    </div>
+    <div id="app">
+      <div id="view" style="position: absolute; inset: 0"></div>
+    </div>
+    <script type="module" src="./entry.js"></script>
+  </body>
+</html>
